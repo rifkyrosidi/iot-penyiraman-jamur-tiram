@@ -1,0 +1,2 @@
+E:/apk rifki/flutter_application_1/android/app/.cxx/Debug/2k115m3t/armeabi-v7a/CMakeFiles/edit_cache.dir
+E:/apk rifki/flutter_application_1/android/app/.cxx/Debug/2k115m3t/armeabi-v7a/CMakeFiles/rebuild_cache.dir
